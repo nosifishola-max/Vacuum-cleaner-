@@ -1,9 +1,9 @@
-import Image from "next/image";
+
 import { CheckCircle2 } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export const Solution = () => {
-  const actionImage = PlaceHolderImages.find(img => img.id === 'cleaning-action');
+  const actionMedia = PlaceHolderImages.find(img => img.id === 'cleaning-action');
   
   const benefits = [
     "Automatic Smart Cleaning",
@@ -12,6 +12,8 @@ export const Solution = () => {
     "Fits Under Beds & Furniture",
     "Easy to Clean Dust Box",
   ];
+
+  const isVideo = actionMedia?.imageUrl.endsWith('.mp4');
 
   return (
     <section className="py-20 bg-white px-4">
@@ -39,17 +41,25 @@ export const Solution = () => {
 
           <div className="w-full lg:w-1/2">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-muted aspect-[4/3]">
-              {actionImage?.imageUrl && (
-                <Image 
-                  src={actionImage.imageUrl} 
-                  alt={actionImage.description || "Robot cleaning"}
-                  width={800}
-                  height={600}
-                  className="object-cover"
-                  data-ai-hint="cleaning robot"
-                />
+              {actionMedia?.imageUrl && (
+                isVideo ? (
+                  <video 
+                    src={actionMedia.imageUrl} 
+                    className="w-full h-full object-cover"
+                    autoPlay 
+                    loop 
+                    muted 
+                    playsInline
+                  />
+                ) : (
+                  <img 
+                    src={actionMedia.imageUrl} 
+                    alt={actionMedia.description || "Robot cleaning"}
+                    className="w-full h-full object-cover"
+                  />
+                )
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8 pointer-events-none">
                 <p className="text-white font-bold text-xl italic leading-tight">
                   "It goes where my broom can't reach!"
                 </p>
