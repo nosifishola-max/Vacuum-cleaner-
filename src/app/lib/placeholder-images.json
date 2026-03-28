@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-vacuum",
+      "description": "Smart robot vacuum cleaner on a modern living room floor",
+      "imageUrl": "https://picsum.photos/seed/sweep1/800/600",
+      "imageHint": "robot vacuum"
+    },
+    {
+      "id": "cleaning-action",
+      "description": "Robot vacuum cleaning under a sofa",
+      "imageUrl": "https://picsum.photos/seed/sweep2/800/600",
+      "imageHint": "cleaning robot"
+    },
+    {
+      "id": "before-after",
+      "description": "Dirty floor vs clean floor comparison",
+      "imageUrl": "https://picsum.photos/seed/sweep3/800/400",
+      "imageHint": "clean floor"
+    },
+    {
+      "id": "testimonial-chioma",
+      "description": "Portrait of a young Nigerian woman",
+      "imageUrl": "https://picsum.photos/seed/user1/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-tunde",
+      "description": "Portrait of a young Nigerian man",
+      "imageUrl": "https://picsum.photos/seed/user2/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "product-demo",
+      "description": "Short clip showing the robot vacuum moving and cleaning",
+      "imageUrl": "https://picsum.photos/seed/sweep4/600/800",
+      "imageHint": "tech product"
+    }
+  ]
+}
