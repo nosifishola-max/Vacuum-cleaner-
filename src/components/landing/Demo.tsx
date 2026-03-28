@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import { Play } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -5,6 +6,8 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 export const Demo = () => {
   const beforeAfter = PlaceHolderImages.find(img => img.id === 'before-after');
   const demoImage = PlaceHolderImages.find(img => img.id === 'product-demo');
+
+  const isBeforeAfterVideo = beforeAfter?.imageUrl.endsWith('.mp4');
 
   return (
     <section className="py-20 bg-white px-4">
@@ -50,13 +53,24 @@ export const Demo = () => {
               </h3>
               <div className="relative rounded-2xl overflow-hidden shadow-lg aspect-video bg-muted">
                 {beforeAfter?.imageUrl && (
-                  <Image 
-                    src={beforeAfter.imageUrl} 
-                    alt="Before and after"
-                    fill
-                    className="object-cover"
-                    data-ai-hint="clean floor"
-                  />
+                  isBeforeAfterVideo ? (
+                    <video 
+                      src={beforeAfter.imageUrl} 
+                      className="w-full h-full object-cover"
+                      autoPlay 
+                      loop 
+                      muted 
+                      playsInline
+                    />
+                  ) : (
+                    <Image 
+                      src={beforeAfter.imageUrl} 
+                      alt="Before and after"
+                      fill
+                      className="object-cover"
+                      data-ai-hint="clean floor"
+                    />
+                  )
                 )}
                 <div className="absolute top-2 left-2 bg-black/70 text-white text-[10px] px-2 py-1 rounded font-bold">BEFORE</div>
                 <div className="absolute bottom-2 right-2 bg-accent text-white text-[10px] px-2 py-1 rounded font-bold">AFTER</div>
