@@ -18,12 +18,12 @@ export const Footer = () => {
             <h4 className="font-bold text-lg">Contact Us</h4>
             <div className="space-y-3">
               <a href="tel:+2349041357966" className="flex items-center gap-3 text-zinc-400 hover:text-white transition-colors">
-                <Phone className="w-5 h-5" />
+                <phone className="w-5 h-5" />
                 <span>+234 904 135 7966</span>
               </a>
               <div className="flex items-center gap-3 text-zinc-400">
                 <Mail className="w-5 h-5" />
-                <span>orders@smartsweeppro.ng</span>
+                <span>immaculategadgets08@gmail.com</span>
               </div>
               <div className="flex items-center gap-3 text-zinc-400">
                 <MapPin className="w-5 h-5" />
