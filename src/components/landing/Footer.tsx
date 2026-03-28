@@ -18,7 +18,7 @@ export const Footer = () => {
             <h4 className="font-bold text-lg">Contact Us</h4>
             <div className="space-y-3">
               <a href="tel:+2349041357966" className="flex items-center gap-3 text-zinc-400 hover:text-white transition-colors">
-                <phone className="w-5 h-5" />
+                <Phone className="w-5 h-5" />
                 <span>+234 904 135 7966</span>
               </a>
               <div className="flex items-center gap-3 text-zinc-400">
@@ -42,14 +42,14 @@ export const Footer = () => {
               Order on WhatsApp
             </a>
             <div className="flex gap-4">
-              <p className="text-xs text-zinc-500">Privacy Policy</p>
-              <p className="text-xs text-zinc-500">Terms of Service</p>
+              <p className="text-xs text-zinc-500 cursor-pointer">Privacy Policy</p>
+              <p className="text-xs text-zinc-500 cursor-pointer">Terms of Service</p>
             </div>
           </div>
         </div>
         
         <div className="pt-12 border-t border-zinc-800 text-center text-zinc-500 text-sm">
-          <p>© {new Date().getFullYear()} SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER Nigeria. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} immaculate stores Nigeria. All Rights Reserved.</p>
         </div>
       </div>
     </footer>
