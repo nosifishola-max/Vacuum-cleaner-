@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import { Star } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -48,13 +47,15 @@ export const SocialProof = () => {
               </div>
               
               <div className="mt-8 flex items-center gap-4">
-                <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-primary/20">
-                  <Image 
-                    src={review.avatar || ""} 
-                    alt={review.name}
-                    fill
-                    className="object-cover"
-                  />
+                <div className="relative w-12 h-12 rounded-full overflow-hidden border-2 border-primary/20 bg-muted">
+                  {review.avatar && (
+                    <Image 
+                      src={review.avatar} 
+                      alt={review.name}
+                      fill
+                      className="object-cover"
+                    />
+                  )}
                 </div>
                 <span className="font-bold text-lg">{review.name}</span>
               </div>

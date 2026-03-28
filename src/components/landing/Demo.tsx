@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import { Play } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -17,14 +16,16 @@ export const Demo = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           {/* TikTok Style Video Placeholder */}
-          <div className="relative aspect-[9/16] max-w-[320px] mx-auto rounded-[2rem] overflow-hidden border-8 border-black shadow-2xl">
-            <Image 
-              src={demoImage?.imageUrl || ""} 
-              alt="Demo video"
-              fill
-              className="object-cover"
-              data-ai-hint="tech product"
-            />
+          <div className="relative aspect-[9/16] max-w-[320px] mx-auto rounded-[2rem] overflow-hidden border-8 border-black shadow-2xl bg-muted">
+            {demoImage?.imageUrl && (
+              <Image 
+                src={demoImage.imageUrl} 
+                alt="Demo video"
+                fill
+                className="object-cover"
+                data-ai-hint="tech product"
+              />
+            )}
             <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
               <div className="w-20 h-20 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center border border-white/50 cursor-pointer hover:scale-110 transition-transform">
                 <Play className="w-8 h-8 text-white fill-white ml-1" />
@@ -47,14 +48,16 @@ export const Demo = () => {
                 <div className="w-2 h-6 bg-accent rounded-full" />
                 Before & After
               </h3>
-              <div className="relative rounded-2xl overflow-hidden shadow-lg aspect-video">
-                <Image 
-                  src={beforeAfter?.imageUrl || ""} 
-                  alt="Before and after"
-                  fill
-                  className="object-cover"
-                  data-ai-hint="clean floor"
-                />
+              <div className="relative rounded-2xl overflow-hidden shadow-lg aspect-video bg-muted">
+                {beforeAfter?.imageUrl && (
+                  <Image 
+                    src={beforeAfter.imageUrl} 
+                    alt="Before and after"
+                    fill
+                    className="object-cover"
+                    data-ai-hint="clean floor"
+                  />
+                )}
                 <div className="absolute top-2 left-2 bg-black/70 text-white text-[10px] px-2 py-1 rounded font-bold">BEFORE</div>
                 <div className="absolute bottom-2 right-2 bg-accent text-white text-[10px] px-2 py-1 rounded font-bold">AFTER</div>
               </div>

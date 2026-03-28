@@ -1,4 +1,3 @@
-
 "use client"
 
 import Image from "next/image";
@@ -54,16 +53,18 @@ export const Hero = () => {
 
           <div className="w-full lg:w-1/2 relative">
             <div className="absolute -inset-4 bg-primary/5 rounded-3xl blur-2xl" />
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/20">
-              <Image 
-                src={heroImage?.imageUrl || ""} 
-                alt={heroImage?.description || "Robot Vacuum"}
-                width={800}
-                height={600}
-                className="object-cover w-full h-auto"
-                priority
-                data-ai-hint="robot vacuum"
-              />
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/20 bg-muted aspect-[4/3]">
+              {heroImage?.imageUrl && (
+                <Image 
+                  src={heroImage.imageUrl} 
+                  alt={heroImage.description || "Robot Vacuum"}
+                  width={800}
+                  height={600}
+                  className="object-cover w-full h-auto"
+                  priority
+                  data-ai-hint="robot vacuum"
+                />
+              )}
               <div className="absolute bottom-4 left-4 right-4 bg-white/80 backdrop-blur-md p-4 rounded-xl flex items-center justify-between">
                 <div>
                   <p className="text-xs font-bold text-muted-foreground">CURRENTLY SERVING</p>

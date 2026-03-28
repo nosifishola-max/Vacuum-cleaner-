@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import { CheckCircle2 } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -39,15 +38,17 @@ export const Solution = () => {
           </div>
 
           <div className="w-full lg:w-1/2">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl">
-              <Image 
-                src={actionImage?.imageUrl || ""} 
-                alt={actionImage?.description || "Robot cleaning"}
-                width={800}
-                height={600}
-                className="object-cover"
-                data-ai-hint="cleaning robot"
-              />
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-muted aspect-[4/3]">
+              {actionImage?.imageUrl && (
+                <Image 
+                  src={actionImage.imageUrl} 
+                  alt={actionImage.description || "Robot cleaning"}
+                  width={800}
+                  height={600}
+                  className="object-cover"
+                  data-ai-hint="cleaning robot"
+                />
+              )}
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
                 <p className="text-white font-bold text-xl italic leading-tight">
                   "It goes where my broom can't reach!"
