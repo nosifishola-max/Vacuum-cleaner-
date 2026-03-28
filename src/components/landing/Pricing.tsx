@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { MessageCircle, ShieldCheck, Truck } from "lucide-react";
 
@@ -21,7 +20,7 @@ export const Pricing = () => {
             <span className="text-muted-foreground line-through text-2xl md:text-3xl font-medium">₦45,000</span>
             <div className="flex flex-col items-center">
               <span className="text-5xl md:text-7xl font-bold text-primary">₦35,000</span>
-              <span className="text-accent font-bold text-sm mt-2">✨ You save ₦10,000 ✨</span>
+              <span className="text-accent font-bold text-sm mt-2">✨ You save ₦10,000 + FREE SHIPPING ✨</span>
             </div>
           </div>
 
@@ -44,13 +43,19 @@ export const Pricing = () => {
               <div className="p-2 bg-white rounded-full shadow-sm">
                 <Truck className="w-5 h-5 text-primary" />
               </div>
-              <span className="font-bold text-sm">Pay on Delivery Available</span>
+              <div className="text-left">
+                <span className="font-bold text-sm block">Free Delivery Nationwide</span>
+                <span className="text-[10px] text-muted-foreground uppercase">Zero delivery fee anywhere in Nigeria</span>
+              </div>
             </div>
             <div className="flex items-center justify-center gap-3">
               <div className="p-2 bg-white rounded-full shadow-sm">
                 <ShieldCheck className="w-5 h-5 text-primary" />
               </div>
-              <span className="font-bold text-sm">1 Year Product Warranty</span>
+              <div className="text-left">
+                <span className="font-bold text-sm block">Pay on Delivery</span>
+                <span className="text-[10px] text-muted-foreground uppercase">Check product before payment</span>
+              </div>
             </div>
           </div>
           

@@ -43,6 +43,9 @@ export const Hero = () => {
                   <div className="w-2 h-2 rounded-full bg-destructive" />
                   Limited Stock Available
                 </span>
+                <span className="text-accent font-bold text-sm">
+                  FREE DELIVERY NATIONWIDE
+                </span>
               </div>
             </div>
 
@@ -67,8 +70,8 @@ export const Hero = () => {
               )}
               <div className="absolute bottom-4 left-4 right-4 bg-white/80 backdrop-blur-md p-4 rounded-xl flex items-center justify-between">
                 <div>
-                  <p className="text-xs font-bold text-muted-foreground">CURRENTLY SERVING</p>
-                  <p className="font-bold text-sm">Lagos & Major Cities 🇳🇬</p>
+                  <p className="text-xs font-bold text-muted-foreground">SHIPPING STATUS</p>
+                  <p className="font-bold text-sm">Free Delivery Across Nigeria 🇳🇬</p>
                 </div>
                 <div className="bg-accent/20 text-accent font-bold px-3 py-1 rounded-full text-xs">
                   Pay on Delivery

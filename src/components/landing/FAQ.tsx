@@ -16,8 +16,12 @@ export const FAQ = () => {
       a: "A full charge provides up to 90-120 minutes of continuous cleaning, enough to clean a standard 3-bedroom apartment.",
     },
     {
-      q: "Do you offer delivery in Lagos?",
-      a: "Yes! We offer fast delivery across Lagos (typically 24 hours) and major cities in Nigeria. Best part? You can pay only when you receive your order.",
+      q: "Is delivery really free across Nigeria?",
+      a: "Absolutely! We offer FREE delivery to all 36 states in Nigeria, including Lagos, Abuja, Port Harcourt, Kano, and beyond. You don't pay any extra for shipping.",
+    },
+    {
+      q: "Can I pay when I receive it?",
+      a: "Yes! We offer Pay on Delivery in Lagos and major cities. You only pay the product price of ₦35,000 when the courier arrives at your door.",
     },
     {
       q: "How do I clean the dust container?",

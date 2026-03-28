@@ -9,6 +9,7 @@ export const Solution = () => {
     "Long-lasting Rechargeable Battery",
     "Works on Tiles, Marble & Wood",
     "Fits Under Beds & Furniture",
+    "FREE Delivery Across Nigeria",
     "Easy to Clean Dust Box",
   ];
 
@@ -26,7 +27,7 @@ export const Solution = () => {
               </p>
             </div>
             
-            <div className="space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {benefits.map((benefit, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <div className="flex-shrink-0 bg-accent/20 rounded-full p-1">
