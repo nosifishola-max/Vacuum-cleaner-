@@ -9,7 +9,7 @@ export const Pricing = () => {
         <div className="bg-primary/5 rounded-[3rem] p-8 md:p-12 border-2 border-primary/20 text-center space-y-8 relative overflow-hidden">
           {/* Discount Badge */}
           <div className="absolute top-6 right-6 bg-accent text-white px-4 py-1 rounded-full text-xs font-bold rotate-12 shadow-lg">
-            33% OFF TODAY
+            22% OFF TODAY
           </div>
 
           <div className="space-y-2">
@@ -20,8 +20,8 @@ export const Pricing = () => {
           <div className="flex flex-col items-center justify-center">
             <span className="text-muted-foreground line-through text-2xl md:text-3xl font-medium">₦45,000</span>
             <div className="flex flex-col items-center">
-              <span className="text-5xl md:text-7xl font-bold text-primary">₦29,999</span>
-              <span className="text-accent font-bold text-sm mt-2">✨ You save ₦15,001 ✨</span>
+              <span className="text-5xl md:text-7xl font-bold text-primary">₦35,000</span>
+              <span className="text-accent font-bold text-sm mt-2">✨ You save ₦10,000 ✨</span>
             </div>
           </div>
 
