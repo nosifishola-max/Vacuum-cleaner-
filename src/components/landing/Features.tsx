@@ -1,4 +1,3 @@
-
 import { Layers, Navigation2, VolumeX, Battery } from "lucide-react";
 
 export const Features = () => {
@@ -29,7 +28,7 @@ export const Features = () => {
     <section className="py-20 bg-background px-4">
       <div className="container mx-auto max-w-6xl">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-headline mb-4">Why Everyone Loves SmartSweep Pro</h2>
+          <h2 className="text-3xl md:text-4xl font-headline mb-4">Why Everyone Loves the SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER</h2>
           <div className="h-1 w-20 bg-primary mx-auto rounded-full" />
         </div>
         

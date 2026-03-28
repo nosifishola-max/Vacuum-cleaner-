@@ -1,4 +1,3 @@
-
 import { CheckCircle2 } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 
@@ -23,7 +22,7 @@ export const Solution = () => {
             <div className="space-y-4">
               <h2 className="text-3xl md:text-5xl font-headline leading-tight">Meet Your New <span className="text-primary">Cleaning Assistant</span></h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                The SmartSweep Pro is designed for the modern Nigerian home. It effortlessly navigates your space, ensuring every corner is dust-free while you focus on what matters.
+                The SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER is designed for the modern Nigerian home. It effortlessly navigates your space, ensuring every corner is dust-free while you focus on what matters.
               </p>
             </div>
             

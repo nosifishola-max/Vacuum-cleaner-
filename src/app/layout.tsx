@@ -1,19 +1,18 @@
-
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'SmartSweep Pro - Clean Your House Without Stress 😱',
+  title: 'SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER - Clean Your House Without Stress 😱',
   description: 'Smart 3-in-1 Robot that Sweeps, Mops & Vacuums Automatically. The perfect cleaning companion for busy Nigerians.',
   openGraph: {
-    title: 'SmartSweep Pro - 3-in-1 Robot Vacuum',
+    title: 'SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER - 3-in-1 Robot Vacuum',
     description: 'Clean Your House Without Stress! Order Now on WhatsApp.',
     images: ['https://picsum.photos/seed/sweep1/800/600'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'SmartSweep Pro - Clean Your House Without Stress 😱',
+    title: 'SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER - Clean Your House Without Stress 😱',
     description: '3-in-1 Robot Cleaner: Sweep, Mop, Vacuum.',
     images: ['https://picsum.photos/seed/sweep1/800/600'],
   },

@@ -1,4 +1,3 @@
-
 import { MessageCircle, Mail, Phone, MapPin } from "lucide-react";
 
 export const Footer = () => {
@@ -7,7 +6,9 @@ export const Footer = () => {
       <div className="container mx-auto max-w-6xl">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
           <div className="space-y-6">
-            <h3 className="text-2xl font-headline font-bold text-primary">SmartSweep Pro</h3>
+            <h3 className="text-xl font-headline font-bold text-primary uppercase leading-tight">
+              SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER
+            </h3>
             <p className="text-zinc-400 leading-relaxed">
               Making cleaning easy and affordable for every Nigerian home. Join the smart cleaning revolution today.
             </p>
@@ -48,7 +49,7 @@ export const Footer = () => {
         </div>
         
         <div className="pt-12 border-t border-zinc-800 text-center text-zinc-500 text-sm">
-          <p>© {new Date().getFullYear()} SmartSweep Pro Nigeria. All Rights Reserved.</p>
+          <p>© {new Date().getFullYear()} SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER Nigeria. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

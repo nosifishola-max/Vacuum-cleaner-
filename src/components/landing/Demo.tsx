@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import { Play } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
@@ -38,7 +37,7 @@ export const Demo = () => {
               <div className="bg-white/90 backdrop-blur-sm p-3 rounded-lg flex items-center gap-3">
                 <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center text-white text-[10px] font-bold">PRO</div>
                 <div className="flex-1">
-                  <p className="text-xs font-bold">@SmartSweepPro</p>
+                  <p className="text-xs font-bold">@Smart3in1Robot</p>
                   <p className="text-[10px]">Real cleaning demo...</p>
                 </div>
               </div>

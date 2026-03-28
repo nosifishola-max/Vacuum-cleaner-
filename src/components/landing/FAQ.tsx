@@ -1,4 +1,3 @@
-
 import {
   Accordion,
   AccordionContent,
@@ -35,7 +34,7 @@ export const FAQ = () => {
       <div className="container mx-auto max-w-3xl">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-headline mb-4">Frequently Asked Questions</h2>
-          <p className="text-muted-foreground">Everything you need to know about SmartSweep Pro</p>
+          <p className="text-muted-foreground">Everything you need to know about the SMART RECHARGEABLE 3-IN-1 SWEEPING ROBOT VACUUM CLEANER</p>
         </div>
         
         <Accordion type="single" collapsible className="w-full space-y-4">
